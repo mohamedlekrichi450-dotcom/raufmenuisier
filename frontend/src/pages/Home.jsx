@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Hammer, Home, DoorOpen, Ruler, Users, Star } from 'lucide-react';
+import { ArrowRight, Hammer, Home as HomeIcon, DoorOpen, Ruler, Users, Star } from 'lucide-react';
 import './Home.css';
 import { MOCK_TESTIMONIALS } from '../utils/mock';
 
 const Home = () => {
   const services = [
     {
-      icon: <Home size={32} />,
+      icon: <HomeIcon size={32} />,
       title: 'Cuisine sur mesure',
       description: 'Conception et réalisation de cuisines entièrement personnalisées adaptées à vos besoins.'
     },

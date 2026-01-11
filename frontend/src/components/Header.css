@@ -6,6 +6,21 @@
   top: 0;
   z-index: 1000;
   border-bottom: 2px solid var(--color-border);
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg');
+  background-size: 300px 300px;
+  opacity: 0.02;
+  pointer-events: none;
+  z-index: -1;
 }
 
 .header-content {

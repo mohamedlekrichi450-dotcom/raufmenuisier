@@ -6,7 +6,7 @@ const About = () => {
     {
       icon: <Award size={32} />,
       title: 'Excellence artisanale',
-      description: 'Un savoir-faire transmis et perfectionné depuis plus de 15 ans dans la menuiserie traditionnelle et moderne.'
+      description: 'Un savoir-faire transmis et perfectionné depuis 30 ans dans la menuiserie traditionnelle et moderne.'
     },
     {
       icon: <Target size={32} />,

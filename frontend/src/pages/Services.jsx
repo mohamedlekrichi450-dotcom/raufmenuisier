@@ -1,10 +1,10 @@
-import { CheckCircle, Home, DoorOpen, Hammer, Ruler, Wrench } from 'lucide-react';
+import { CheckCircle, HomeIcon, DoorOpen, Hammer, Ruler, Wrench } from 'lucide-react';
 import './Services.css';
 import { MOCK_SERVICES } from '../utils/mock';
 
 const Services = () => {
   const serviceIcons = {
-    1: <Home size={40} />,
+    1: <HomeIcon size={40} />,
     2: <DoorOpen size={40} />,
     3: <Ruler size={40} />,
     4: <Hammer size={40} />,

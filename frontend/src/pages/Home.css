@@ -262,6 +262,27 @@
   background: var(--bg-wood);
   border-radius: 12px;
   border: 1px solid var(--color-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.why-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg');
+  background-size: cover;
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.why-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .why-card svg {

@@ -152,7 +152,7 @@ const Home = () => {
               <Hammer size={40} />
               <h3>Savoir-faire artisanal</h3>
               <p>
-                Plus de 15 ans d'expérience dans la menuiserie traditionnelle
+                30 ans d'expérience dans la menuiserie traditionnelle
                 et moderne. Techniques éprouvées et finitions soignées.
               </p>
             </div>

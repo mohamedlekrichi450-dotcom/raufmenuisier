@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Hammer, Home as HomeIcon, DoorOpen, Ruler, Users, Star } from 'lucide-react';
+import { ArrowRight, Hammer, HomeIcon, DoorOpen, Ruler, Users, Star } from 'lucide-react';
 import './Home.css';
 import { MOCK_TESTIMONIALS } from '../utils/mock';
 
@@ -27,6 +27,25 @@ const Home = () => {
     { number: '100%', label: 'Satisfaction client' },
     { number: '15+', label: 'Ans de métier' },
     { number: '100+', label: 'Projets réalisés' }
+  ];
+
+  const galleryImages = [
+    {
+      url: 'https://images.pexels.com/photos/447592/pexels-photo-447592.jpeg',
+      title: 'Mobilier sur mesure'
+    },
+    {
+      url: 'https://images.unsplash.com/photo-1626081063434-79a2169791b1',
+      title: 'Artisan au travail'
+    },
+    {
+      url: 'https://images.unsplash.com/photo-1565538810643-b5bdb714032a',
+      title: 'Cuisine en bois'
+    },
+    {
+      url: 'https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg',
+      title: 'Texture bois naturel'
+    }
   ];
 
   return (
@@ -103,6 +122,24 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Gallery Section - NEW */}
+      <section className="section gallery-section">
+        <div className="container">
+          <div className="section-title">
+            <h2>Nos Réalisations</h2>
+            <p>Découvrez quelques exemples de notre travail artisanal</p>
+          </div>
+          <div className="gallery-grid">
+            {galleryImages.map((image, index) => (
+              <div key={index} className="gallery-item">
+                <img src={image.url} alt={image.title} />
+                <div className="gallery-overlay">{image.title}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Why Choose Us */}
       <section className="section why-us">
         <div className="container">
@@ -151,7 +188,7 @@ const Home = () => {
               <div key={testimonial.id} className="testimonial-card card">
                 <div className="testimonial-stars">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={20} fill="#FFB800" color="#FFB800" />
+                    <Star key={i} size={20} fill="#d4a574" color="#d4a574" />
                   ))}
                 </div>
                 <p className="testimonial-text">"{testimonial.text}"</p>

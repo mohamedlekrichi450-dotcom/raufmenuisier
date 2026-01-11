@@ -145,7 +145,7 @@ const About = () => {
               </div>
               <div className="info-item">
                 <strong>Expérience</strong>
-                <span>Plus de 15 ans</span>
+                <span>30 ans</span>
               </div>
               <div className="info-item">
                 <strong>Localisation</strong>

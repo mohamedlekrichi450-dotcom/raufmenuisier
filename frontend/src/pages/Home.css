@@ -416,8 +416,10 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path fill="rgba(255,255,255,0.05)" d="M0,0 L1200,0 L1200,120 L0,120 Z"/></svg>');
+  background-image: url('https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg');
+  background-size: cover;
   opacity: 0.1;
+  pointer-events: none;
 }
 
 .cta-content {

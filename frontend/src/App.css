@@ -1,12 +1,17 @@
 :root {
   --bg-white: #ffffff;
-  --bg-light: #f8f9fa;
+  --bg-light: #faf9f7;
+  --bg-wood: #f5f1ed;
   --color-anthracite: #2c3e50;
+  --color-wood-dark: #8b5a3c;
+  --color-wood-medium: #a67c52;
+  --color-wood-light: #d4a574;
   --color-blue: #0073e6;
   --color-blue-hover: #0056b3;
   --color-text-dark: #1a1a1a;
   --color-text-gray: #6c757d;
-  --color-border: #dee2e6;
+  --color-border: #e8ddd3;
+  --color-accent: #c17b4a;
 }
 
 * {
@@ -21,6 +26,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-wood);
 }
 
 .App {
@@ -33,7 +39,7 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   line-height: 1.2;
-  color: var(--color-anthracite);
+  color: var(--color-wood-dark);
 }
 
 h1 {
@@ -60,7 +66,7 @@ p {
 
 /* Buttons */
 .btn-primary {
-  background: var(--color-blue);
+  background: linear-gradient(135deg, var(--color-wood-dark), var(--color-accent));
   color: white;
   border: none;
   border-radius: 8px;
@@ -75,12 +81,12 @@ p {
   justify-content: center;
   gap: 8px;
   min-height: 48px;
+  box-shadow: 0 4px 12px rgba(139, 90, 60, 0.2);
 }
 
 .btn-primary:hover {
-  background: var(--color-blue-hover);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(0, 115, 230, 0.3);
+  box-shadow: 0 6px 20px rgba(139, 90, 60, 0.3);
 }
 
 .btn-primary:active {
@@ -89,8 +95,8 @@ p {
 
 .btn-secondary {
   background: transparent;
-  color: var(--color-blue);
-  border: 2px solid var(--color-blue);
+  color: var(--color-wood-dark);
+  border: 2px solid var(--color-wood-dark);
   border-radius: 8px;
   padding: 14px 30px;
   font-size: 1rem;
@@ -106,7 +112,7 @@ p {
 }
 
 .btn-secondary:hover {
-  background: var(--color-blue);
+  background: var(--color-wood-dark);
   color: white;
   transform: translateY(-2px);
 }
@@ -149,14 +155,30 @@ p {
   background: white;
   border-radius: 12px;
   padding: 32px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(139, 90, 60, 0.1);
   transition: all 0.3s ease;
   height: 100%;
+  border: 1px solid var(--color-border);
 }
 
 .card:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px rgba(139, 90, 60, 0.15);
   transform: translateY(-4px);
+}
+
+/* Wood texture accent */
+.wood-accent {
+  position: relative;
+}
+
+.wood-accent::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-wood-dark), var(--color-wood-light), var(--color-wood-dark));
 }
 
 /* Responsive */

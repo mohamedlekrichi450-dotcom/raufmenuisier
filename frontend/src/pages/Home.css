@@ -147,6 +147,20 @@
 /* Services Home */
 .services-home {
   background: var(--bg-wood);
+  position: relative;
+}
+
+.services-home::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg');
+  background-size: 400px 400px;
+  opacity: 0.015;
+  pointer-events: none;
 }
 
 .services-grid {

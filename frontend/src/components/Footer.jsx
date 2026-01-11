@@ -14,7 +14,7 @@ const Footer = () => {
                 <span className="logo-secondary">Menuiserie</span>
               </div>
               <p className="footer-description">
-                Artisan menuisier passionné depuis plus de 15 ans, Monsieur
+                Artisan menuisier passionné depuis 30 ans, Monsieur
                 Mubasher Rauf vous accompagne dans tous vos projets de
                 menuiserie en Île-de-France.
               </p>

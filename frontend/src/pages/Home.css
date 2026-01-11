@@ -178,6 +178,27 @@
   transition: all 0.3s ease;
   box-shadow: 0 2px 8px rgba(139, 90, 60, 0.1);
   border: 1px solid var(--color-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg');
+  background-size: cover;
+  opacity: 0.02;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.service-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .service-card:hover {

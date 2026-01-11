@@ -5,28 +5,28 @@ const About = () => {
   const values = [
     {
       icon: <Award size={32} />,
-      title: 'Excellence',
-      description: 'Nous visons l\'excellence dans chaque intervention pour garantir votre satisfaction.'
+      title: 'Excellence artisanale',
+      description: 'Un savoir-faire transmis et perfectionné depuis plus de 15 ans dans la menuiserie traditionnelle et moderne.'
     },
     {
       icon: <Target size={32} />,
-      title: 'Précision',
-      description: 'Chaque projet est exécuté avec précision et attention aux détails.'
+      title: 'Précision et qualité',
+      description: 'Chaque projet est réalisé avec la plus grande précision, des finitions soignées et des matériaux de qualité.'
     },
     {
       icon: <Users size={32} />,
-      title: 'Écoute client',
-      description: 'Votre satisfaction est notre priorité. Nous adaptons nos services à vos besoins.'
+      title: 'Écoute et conseil',
+      description: 'Un accompagnement personnalisé de A à Z pour transformer vos idées en réalité avec des conseils d\'expert.'
     }
   ];
 
   const commitments = [
     'Respect des délais convenus',
-    'Sécurité des marchandises',
+    'Travail soigné et finitions parfaites',
     'Transparence tarifaire',
-    'Disponibilité et réactivité',
-    'Professionnalisme constant',
-    'Conformité aux normes'
+    'Matériaux de qualité',
+    'Garantie sur tous les travaux',
+    'Conseils personnalisés'
   ];
 
   return (
@@ -34,10 +34,9 @@ const About = () => {
       {/* Hero Section */}
       <section className="page-hero">
         <div className="container">
-          <h1>À propos de RAUF Manutention</h1>
+          <h1>À propos de RAUF Menuiserie</h1>
           <p className="hero-subtitle">
-            Votre partenaire de confiance pour tous vos besoins de manutention
-            en Île-de-France
+            Artisan menuisier passionné au service de vos projets en Île-de-France
           </p>
         </div>
       </section>
@@ -49,21 +48,20 @@ const About = () => {
             <div className="about-text">
               <h2>Notre Histoire</h2>
               <p>
-                Fondée en octobre 2022, <strong>RAUF Mubasher</strong> est une
-                entreprise spécialisée dans la manutention non portuaire,
-                enregistrée au RCS de Pontoise sous le numéro SIRET 947 535 373
-                00015.
+                <strong>Monsieur Mubasher Rauf</strong> est un artisan menuisier
+                passionné avec plus de 15 ans d'expérience dans le domaine de
+                la menuiserie traditionnelle et moderne.
               </p>
               <p>
-                Basée à Goussainville dans le Val-d'Oise, notre entreprise s'est
-                rapidement imposée comme un acteur fiable et professionnel dans
-                le secteur de la manutention en Île-de-France.
+                Basé à Goussainville dans le Val-d'Oise, notre atelier se
+                spécialise dans la création de meubles sur mesure, l'agencement
+                intérieur et la rénovation de boiseries.
               </p>
               <p>
-                Sous la direction de <strong>Monsieur Mubasher Rauf</strong>,
-                entrepreneur individuel expérimenté, nous mettons notre
-                expertise au service des entreprises et particuliers qui ont
-                besoin de services de manutention de qualité.
+                Chaque projet est unique et fait l'objet d'une attention
+                particulière. De la conception à la réalisation, nous
+                accompagnons nos clients pour transformer leurs idées en
+                créations durables et esthétiques.
               </p>
             </div>
 
@@ -71,17 +69,17 @@ const About = () => {
               <div className="highlight-box">
                 <h3>Notre Mission</h3>
                 <p>
-                  Fournir des services de manutention professionnels, fiables et
-                  adaptés aux besoins spécifiques de chaque client, tout en
-                  garantissant la sécurité et l'efficacité.
+                  Créer des pièces uniques et sur mesure qui allient
+                  fonctionnalité, esthétique et durabilité, tout en respectant
+                  le savoir-faire artisanal traditionnel.
                 </p>
               </div>
               <div className="highlight-box">
                 <h3>Notre Vision</h3>
                 <p>
-                  Devenir le partenaire de référence en manutention dans la
-                  région, reconnu pour notre professionnalisme, notre réactivité
-                  et la qualité de nos services.
+                  Être reconnu comme l'artisan menuisier de référence dans la
+                  région pour la qualité de nos réalisations et notre approche
+                  personnalisée.
                 </p>
               </div>
             </div>
@@ -116,7 +114,7 @@ const About = () => {
               <h2>Nos Engagements</h2>
               <p>
                 Nous nous engageons à respecter les plus hauts standards de
-                qualité et de sécurité dans tous nos services de manutention.
+                qualité et de finition dans tous nos projets de menuiserie.
               </p>
             </div>
             <div className="commitments-grid">
@@ -135,39 +133,31 @@ const About = () => {
       <section className="section company-info-section">
         <div className="container">
           <div className="company-info-card card">
-            <h2>Informations Légales</h2>
+            <h2>Informations Entreprise</h2>
             <div className="info-grid">
               <div className="info-item">
-                <strong>Raison sociale</strong>
-                <span>RAUF MUBASHER</span>
+                <strong>Artisan</strong>
+                <span>Monsieur Mubasher Rauf</span>
               </div>
               <div className="info-item">
-                <strong>Forme juridique</strong>
-                <span>Entrepreneur Individuel</span>
+                <strong>Spécialité</strong>
+                <span>Menuiserie sur mesure</span>
               </div>
               <div className="info-item">
-                <strong>SIRET</strong>
-                <span>947 535 373 00015</span>
+                <strong>Expérience</strong>
+                <span>Plus de 15 ans</span>
               </div>
               <div className="info-item">
-                <strong>SIREN</strong>
-                <span>947 535 373</span>
+                <strong>Localisation</strong>
+                <span>Goussainville (95190)</span>
               </div>
               <div className="info-item">
-                <strong>Code APE</strong>
-                <span>5224B - Manutention non portuaire</span>
+                <strong>Zone d'intervention</strong>
+                <span>Val-d'Oise et Île-de-France</span>
               </div>
               <div className="info-item">
-                <strong>TVA intracommunautaire</strong>
-                <span>FR82947535373</span>
-              </div>
-              <div className="info-item">
-                <strong>Greffe</strong>
-                <span>RCS Pontoise</span>
-              </div>
-              <div className="info-item">
-                <strong>Date d'immatriculation</strong>
-                <span>01/10/2022</span>
+                <strong>Services</strong>
+                <span>Cuisine, agencement, portes, parquets, rénovation</span>
               </div>
             </div>
           </div>

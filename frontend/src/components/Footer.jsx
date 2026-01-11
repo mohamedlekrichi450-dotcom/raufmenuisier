@@ -11,11 +11,12 @@ const Footer = () => {
             <div className="footer-column">
               <div className="footer-logo">
                 <span className="logo-primary">RAUF</span>
-                <span className="logo-secondary">Manutention</span>
+                <span className="logo-secondary">Menuiserie</span>
               </div>
               <p className="footer-description">
-                Expert en manutention depuis 2022, Monsieur Mubasher Rauf vous
-                accompagne dans tous vos besoins de manutention en Île-de-France.
+                Artisan menuisier passionné depuis plus de 15 ans, Monsieur
+                Mubasher Rauf vous accompagne dans tous vos projets de
+                menuiserie en Île-de-France.
               </p>
             </div>
 
@@ -49,12 +50,13 @@ const Footer = () => {
             </div>
 
             <div className="footer-column">
-              <h4>Informations</h4>
+              <h4>Services</h4>
               <ul className="footer-info">
-                <li>SIRET: 947 535 373 00015</li>
-                <li>APE: 5224B</li>
-                <li>RCS Pontoise</li>
-                <li>TVA: FR82947535373</li>
+                <li>Cuisine sur mesure</li>
+                <li>Agencement intérieur</li>
+                <li>Portes et fenêtres</li>
+                <li>Parquets et escaliers</li>
+                <li>Rénovation</li>
               </ul>
             </div>
           </div>
@@ -63,7 +65,7 @@ const Footer = () => {
 
       <div className="footer-bottom">
         <div className="container">
-          <p>© 2025 RAUF Mubasher - Tous droits réservés</p>
+          <p>© 2025 RAUF Menuiserie - Tous droits réservés</p>
         </div>
       </div>
     </footer>

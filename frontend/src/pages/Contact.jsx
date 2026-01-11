@@ -44,7 +44,7 @@ const Contact = () => {
         <div className="container">
           <h1>Contactez-nous</h1>
           <p className="hero-subtitle">
-            Une question ? Un projet ? N'hésitez pas à nous contacter.
+            Un projet de menuiserie ? N'hésitez pas à nous contacter.
             Nous vous répondons rapidement.
           </p>
         </div>
@@ -59,7 +59,7 @@ const Contact = () => {
               <h2>Demander un devis</h2>
               <p className="form-description">
                 Remplissez le formulaire ci-dessous et nous vous répondrons dans
-                les plus brefs délais.
+                les plus brefs délais avec un devis personnalisé.
               </p>
               <form onSubmit={handleSubmit} className="contact-form">
                 <div className="form-group">
@@ -104,7 +104,7 @@ const Contact = () => {
                 </div>
 
                 <div className="form-group">
-                  <label htmlFor="subject">Sujet *</label>
+                  <label htmlFor="subject">Type de projet *</label>
                   <select
                     id="subject"
                     name="subject"
@@ -112,17 +112,18 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                   >
-                    <option value="">Sélectionnez un sujet</option>
-                    <option value="devis">Demande de devis</option>
-                    <option value="manutention">Manutention manuelle</option>
-                    <option value="logistique">Préparation logistique</option>
-                    <option value="urgence">Intervention d'urgence</option>
-                    <option value="autre">Autre demande</option>
+                    <option value="">Sélectionnez un type de projet</option>
+                    <option value="cuisine">Cuisine sur mesure</option>
+                    <option value="agencement">Agencement intérieur</option>
+                    <option value="portes">Portes et fenêtres</option>
+                    <option value="parquet">Parquets et escaliers</option>
+                    <option value="renovation">Rénovation</option>
+                    <option value="autre">Autre projet</option>
                   </select>
                 </div>
 
                 <div className="form-group">
-                  <label htmlFor="message">Message *</label>
+                  <label htmlFor="message">Description du projet *</label>
                   <textarea
                     id="message"
                     name="message"
@@ -130,13 +131,13 @@ const Contact = () => {
                     onChange={handleChange}
                     required
                     rows="6"
-                    placeholder="Décrivez votre projet ou votre besoin..."
+                    placeholder="Décrivez votre projet en détail..."
                   ></textarea>
                 </div>
 
                 <button type="submit" className="btn-primary">
                   <Send size={20} />
-                  Envoyer le message
+                  Envoyer la demande
                 </button>
               </form>
             </div>
@@ -173,7 +174,7 @@ const Contact = () => {
                       <MapPin size={24} />
                     </div>
                     <div className="info-content">
-                      <strong>Adresse</strong>
+                      <strong>Atelier</strong>
                       <span>
                         46 Avenue de la Renaissance
                         <br />
@@ -188,7 +189,7 @@ const Contact = () => {
                 <h3>Zone d'intervention</h3>
                 <p>
                   Nous intervenons dans tout le Val-d'Oise et l'Île-de-France
-                  pour répondre rapidement à vos besoins de manutention.
+                  pour tous vos projets de menuiserie sur mesure.
                 </p>
                 <ul className="zone-list">
                   <li>Val-d'Oise (95)</li>

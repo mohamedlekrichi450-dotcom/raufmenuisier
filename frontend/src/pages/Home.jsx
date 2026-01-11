@@ -208,24 +208,34 @@ const Home = () => {
             <h2>Témoignages Clients</h2>
             <p>Ce que nos clients disent de nous</p>
           </div>
-          <div className="testimonials-grid">
-            {MOCK_TESTIMONIALS.map((testimonial) => (
-              <div key={testimonial.id} className="testimonial-card card">
-                <div className="testimonial-stars">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} size={20} fill="#d4a574" color="#d4a574" />
-                  ))}
-                </div>
-                <p className="testimonial-text">"{testimonial.text}"</p>
-                <div className="testimonial-author">
-                  <div className="author-info">
-                    <strong>{testimonial.name}</strong>
-                    <span>{testimonial.company}</span>
+          {loadingTestimonials ? (
+            <div style={{ textAlign: 'center', padding: '40px' }}>
+              <p>Chargement des témoignages...</p>
+            </div>
+          ) : testimonials.length > 0 ? (
+            <div className="testimonials-grid">
+              {testimonials.map((testimonial) => (
+                <div key={testimonial.id} className="testimonial-card card">
+                  <div className="testimonial-stars">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} size={20} fill="#d4a574" color="#d4a574" />
+                    ))}
+                  </div>
+                  <p className="testimonial-text">"{testimonial.text}"</p>
+                  <div className="testimonial-author">
+                    <div className="author-info">
+                      <strong>{testimonial.name}</strong>
+                      <span>{testimonial.company}</span>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          ) : (
+            <div style={{ textAlign: 'center', padding: '40px' }}>
+              <p>Aucun témoignage disponible pour le moment.</p>
+            </div>
+          )}
         </div>
       </section>
 

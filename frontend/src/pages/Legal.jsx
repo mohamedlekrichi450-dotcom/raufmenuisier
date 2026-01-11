@@ -16,39 +16,19 @@ const Legal = () => {
           <div className="legal-content">
             {/* Company Info */}
             <div className="legal-section">
-              <h2>1. Informations légales</h2>
+              <h2>1. Informations sur l'artisan</h2>
               <div className="legal-info-grid">
                 <div className="legal-info-item">
-                  <strong>Raison sociale :</strong>
-                  <span>RAUF MUBASHER</span>
+                  <strong>Artisan :</strong>
+                  <span>Monsieur Mubasher Rauf</span>
                 </div>
                 <div className="legal-info-item">
-                  <strong>Forme juridique :</strong>
-                  <span>Entrepreneur Individuel</span>
+                  <strong>Activité :</strong>
+                  <span>Menuiserie artisanale sur mesure</span>
                 </div>
                 <div className="legal-info-item">
-                  <strong>SIRET :</strong>
-                  <span>947 535 373 00015</span>
-                </div>
-                <div className="legal-info-item">
-                  <strong>SIREN :</strong>
-                  <span>947 535 373</span>
-                </div>
-                <div className="legal-info-item">
-                  <strong>Numéro de TVA intracommunautaire :</strong>
-                  <span>FR82947535373</span>
-                </div>
-                <div className="legal-info-item">
-                  <strong>Code NAF/APE :</strong>
-                  <span>5224B - Manutention non portuaire</span>
-                </div>
-                <div className="legal-info-item">
-                  <strong>Greffe :</strong>
-                  <span>RCS Pontoise</span>
-                </div>
-                <div className="legal-info-item">
-                  <strong>Date d'immatriculation :</strong>
-                  <span>01 octobre 2022</span>
+                  <strong>Statut :</strong>
+                  <span>Artisan menuisier indépendant</span>
                 </div>
               </div>
             </div>
@@ -58,7 +38,7 @@ const Legal = () => {
               <h2>2. Coordonnées</h2>
               <div className="legal-info-grid">
                 <div className="legal-info-item">
-                  <strong>Siège social :</strong>
+                  <strong>Atelier :</strong>
                   <span>
                     46 Avenue de la Renaissance
                     <br />
@@ -83,7 +63,7 @@ const Legal = () => {
               <h2>3. Responsable de la publication</h2>
               <p>
                 Le responsable de la publication du site est{' '}
-                <strong>Monsieur Mubasher Rauf</strong>, entrepreneur individuel.
+                <strong>Monsieur Mubasher Rauf</strong>, artisan menuisier.
               </p>
             </div>
 
@@ -104,14 +84,14 @@ const Legal = () => {
               <h2>5. Propriété intellectuelle</h2>
               <p>
                 L'ensemble du contenu de ce site (textes, images, logos,
-                graphismes) est la propriété exclusive de RAUF MUBASHER ou fait
+                graphismes) est la propriété exclusive de RAUF Menuiserie ou fait
                 l'objet d'une autorisation d'utilisation.
               </p>
               <p>
                 Toute reproduction, distribution, modification, adaptation,
                 retransmission ou publication de ces différents éléments est
                 strictement interdite sans l'accord exprès par écrit de RAUF
-                MUBASHER.
+                Menuiserie.
               </p>
             </div>
 
@@ -125,7 +105,8 @@ const Legal = () => {
               </p>
               <p>
                 Les informations recueillies via le formulaire de contact sont
-                destinées à RAUF MUBASHER pour le traitement de votre demande.
+                destinées à RAUF Menuiserie pour le traitement de votre demande
+                de devis.
               </p>
               <p>
                 Pour exercer vos droits, vous pouvez nous contacter :

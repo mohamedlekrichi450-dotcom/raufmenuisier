@@ -23,7 +23,7 @@ const Header = () => {
           <Link to="/" className="logo">
             <div className="logo-text">
               <span className="logo-primary">RAUF</span>
-              <span className="logo-secondary">Manutention</span>
+              <span className="logo-secondary">Menuiserie</span>
             </div>
           </Link>
 

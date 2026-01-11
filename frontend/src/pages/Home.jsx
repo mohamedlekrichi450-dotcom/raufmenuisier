@@ -23,10 +23,10 @@ const Home = () => {
   ];
 
   const stats = [
-    { number: '3+', label: 'Années d\'expérience' },
+    { number: '30+', label: 'Années d\'expérience' },
     { number: '100%', label: 'Satisfaction client' },
-    { number: '15+', label: 'Ans de métier' },
-    { number: '100+', label: 'Projets réalisés' }
+    { number: '200+', label: 'Clients satisfaits' },
+    { number: '500+', label: 'Projets réalisés' }
   ];
 
   const galleryImages = [

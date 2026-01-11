@@ -1,9 +1,34 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Hammer, HomeIcon, DoorOpen, Ruler, Users, Star } from 'lucide-react';
 import './Home.css';
-import { MOCK_TESTIMONIALS } from '../utils/mock';
+import { useState, useEffect } from 'react';
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const Home = () => {
+  const [testimonials, setTestimonials] = useState([]);
+  const [loadingTestimonials, setLoadingTestimonials] = useState(true);
+
+  useEffect(() => {
+    fetchTestimonials();
+  }, []);
+
+  const fetchTestimonials = async () => {
+    try {
+      const response = await fetch(`${API}/testimonials`);
+      if (response.ok) {
+        const data = await response.json();
+        setTestimonials(data);
+      } else {
+        console.error('Erreur lors du chargement des témoignages');
+      }
+    } catch (error) {
+      console.error('Erreur:', error);
+    } finally {
+      setLoadingTestimonials(false);
+    }
+  };
   const services = [
     {
       icon: <HomeIcon size={32} />,

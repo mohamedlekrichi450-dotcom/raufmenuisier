@@ -49,7 +49,7 @@ const About = () => {
               <h2>Notre Histoire</h2>
               <p>
                 <strong>Monsieur Mubasher Rauf</strong> est un artisan menuisier
-                passionné avec plus de 15 ans d'expérience dans le domaine de
+                passionné avec 30 ans d'expérience dans le domaine de
                 la menuiserie traditionnelle et moderne.
               </p>
               <p>

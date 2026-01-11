@@ -1,7 +1,18 @@
 .footer {
-  background: var(--color-anthracite);
+  background: linear-gradient(135deg, var(--color-wood-dark), var(--color-accent));
   color: white;
   margin-top: auto;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #f5deb3, #d4a574, #f5deb3);
 }
 
 .footer-main {
